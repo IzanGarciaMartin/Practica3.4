@@ -1,0 +1,7 @@
+services:
+  web:
+    image: izangarciamartn/nginx-2048:latest
+    container_name: web-2048
+    ports:
+      - "80:80"
+    restart: always
