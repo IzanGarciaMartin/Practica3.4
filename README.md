@@ -30,8 +30,8 @@ docker images
 ```
 
 **Evidencias:**
-[](evidencias/01-Dockerfile.png)
-[](evidencias/02-ImagenCreada.png)
+![Dockerfile](evidencias/01-Dockerfile.png)
+![Imagen Creada](evidencias/02-ImagenCreada.png)
 
 ## 3. Ejecución del contenedor
 
@@ -56,8 +56,8 @@ curl -I http://localhost
 Finalmente, se ha accedido a la aplicación desde el navegador utilizando la IP pública de la instancia EC2.
 
 **Evidencias:**
-[](evidencias/03-ContenedorFuncionando.png)
-[](evidencias/04-Web2048.png)
+![Contenedor Funcionando](evidencias/03-ContenedorFuncionando.png)
+![Web 2048](evidencias/04-Web2048.png)
 
 ## 4. Publicación de la imagen en Docker Hub
 
@@ -88,8 +88,8 @@ La imagen está disponible en:
 [Docker Hub - nginx-2048](https://hub.docker.com/r/izangarciamartn/nginx-2048)
 
 **Evidencias:**
-[](evidencias/05-DockerPush.png)
-[](evidencias/06-PushLatest.png)
+![Docker push](evidencias/05-DockerPush.png)
+![Push latest](evidencias/06-PushLatest.png)
 
 ## 5. Automatización con GitHub Actions
 
@@ -116,8 +116,8 @@ Para gestionar las credenciales de forma segura se han configurado los siguiente
 De esta manera, no es necesario incluir las credenciales directamente en el código del proyecto.
 
 **Evidencias:**
-[](evidencias/07-CrearToken.png)
-[](evidencias/08-GithubActions.png)
+![Crear token docker](evidencias/07-CrearToken.png)
+![Github Actions](evidencias/08-GithubActions.png)
 
 ## 6. Despliegue mediante Docker Compose
 
@@ -150,7 +150,7 @@ docker ps
 La aplicación queda accesible desde el navegador mediante la IP pública de la instancia EC2.
 
 **Evidencia:**
-[](evidencias/09-ComposeUp.png)
+![Compose up de la pagina](evidencias/09-ComposeUp.png)
 
 ## 7. Conclusión
 
